@@ -10,6 +10,7 @@
 <meta name="theme-color" content="#07090d">
 <link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAAEbUlEQVR4Xu3cwXHbMBCFYTqTk2+ecRkuJCWlhJSUQlJQDpzhaGyDwpLYfQvs/50tylg+PkimpZf3t9cN+M4PxoIWwgHCATuaAzQH7GgO0BywozlAc8CO5gDNATuaAzQH7GgO0BywozlAc8CO5gDNATuaAzQH7GgO0BywozlAc8CO5gDNATuaAzQH7H7aHyL27+9v8W9ww8evPzceHe1liq9gmDoQLfmDkjocS2biq7QpyRiOIpnIn5J071bKJmPb0q09UXNUjsUnSTaaLM1BMh4lmYa+OZIMIidthYjDcSEZ2nndNNd6leEwTWrqTHw1xdpl4eiczmKZuJwSyRw04ehJhmQcKjkHIni3knMQWj1XQs/cxopujqcr7BnTwlLNR9AcJ4onY9tyTSA0HOeXBcnYnc/habUMFBcOktEvST7iwsFuYpKhR4PCcVIbGaaQ08lkYjaXiHDErKSagKlGhIMN5TJtrSrDoV35LIRTcg9HQPuV5T1b93C0CC+I6ahmJQsH8vMNh3fvwXXCvuFgTxlFsrNowoEpEA40OYajtR1KGnIBrbn5vexwDAdmRzig2FYwO5oDNAfsaA7QHLCjOUBzwI7mAM0BO5oDTfN9g/FwfKampW44em5mHj9T805yxXD0xOKT/SHVIlLuNceFZBzuPHZGtcJx/+zeP8JECoVj1HkddZz8qoRj7Bkde7S0SoTD41x6HDOb9cPhdxb9jpzE4uHwPn/ex9daPBy4Y+VwxFzWMc8isXI4cBPhQNOy4Yhs+8jnirRsOHAf4UC9bQX30RygOWBHc4DmgB3NgXrNEfnPwJHPFYnmQL3mwH0rN0dM28c8i8TK4cBNi4fD+7L2Pr7W4uFw/Qzj2snYtgLhcMrH8smoEo7h+aiQjELhGJiPIsmoFY4h+aiTjHLhuJmPUsnYtpJf3rKfY9N/BVeLxa7iN/vsjvPNd4K11A3HoWYr9Fj/j2C4jHCgiXCAcMCO5gDNATuaAzQH7GgO0BywozlAc8DOsTlaN7RM98pxaM3N78ahYzgwO8KBZK852FmsJBPzbQ6/7RA71wn7hgNTk4VD0pOTUs3KPRyuvVec92zdw3FCdUHMRTglZTisHx4pSJiMoE+8ebdfTQFTDWqOk5VoL47M5J+2CgrHOfLxVYaZxIXjvAYzzCKP82kEbCi7uHA8/XMe+dglSUZ0OJ4iH6km8PL+9vr0nI3Vs/6w5swj4VhCt5Vdz4nvmdRKetbbM7exBM3Rs7Me4icSrCcWnVfUcLJwPH3l9cliKenMRH/XelCGw5oP7aSGMGVCvl5xOK7low5tX+rDYXoJUoc2FjvBu5VvZZhFHkmmkaU5Dhd25ZUkiUWu5jikmk6wbGtP1xyPirRItkwcUodj7b0mbSYmC8cydZI/EI/maA5IZHkri4QIB5oIBwgH7GgO0BywozlAc8CO5gDNATuaAzQH7GgO0BywozlAc8CO5gDNATuaAzQH7GgO0BywozlAc8CO5gDNATuaAzQH7P4DrX0pdh8vrNgAAAAASUVORK5CYII=">
 <title>Hisobim — kirim-chiqim</title>
+<script>try{if(localStorage.getItem("hisobim_lock"))document.documentElement.classList.add("locked")}catch(e){}</script>
 <style>
 :root{--bg:#07090d;--s1:rgba(255,255,255,.055);--s2:rgba(255,255,255,.09);--line:rgba(255,255,255,.09);--ink:#f3f1ea;--mute:#8b8f98;--gold:#e8c982;--gold2:#b8924a;--in:#4ee0a5;--out:#ff7a66;--ease:cubic-bezier(.22,1,.36,1)}
 *{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}
@@ -141,6 +142,31 @@ nav button.on{color:var(--gold)}nav button.on span{transform:translateY(-2px) sc
 .use{margin-top:12px}
 textarea{width:100%;min-height:86px;font:inherit;font-size:13px;color:var(--ink);background:rgba(255,255,255,.05);border:1px solid var(--line);border-radius:16px;padding:12px;outline:none;resize:vertical;margin-top:8px}
 textarea:focus{border-color:var(--gold);box-shadow:0 0 0 4px rgba(232,201,130,.14)}
+
+[hidden]{display:none!important}
+.seg.t3{grid-template-columns:repeat(3,1fr)}
+.seg.t3::before{width:calc((100% - 8px)/3)}
+.seg.t[data-v="tr"]{--x:200%;--pill:linear-gradient(135deg,var(--gold),var(--gold2))}
+.seg.d[data-v="karta"]{--x:100%}
+.seg.t3 button{font-size:14px;padding:12px 4px}
+.seg.d button{font-size:13px}
+.a.tr{color:var(--gold)}
+.sline{display:flex;justify-content:space-between;align-items:center;font-size:14px;margin:8px 0 4px}
+.sline b{color:var(--gold)}
+#lock{position:fixed;inset:0;z-index:50;display:none;flex-direction:column;align-items:center;justify-content:center;background:radial-gradient(900px 500px at 50% -10%,#1d160a,transparent 60%),#07090d;padding:24px}
+.locked #lock,#lock.show{display:flex}
+#lock .lg{font-size:46px;animation:float2 3s ease-in-out infinite}
+#lock h2{font-size:18px;margin-top:10px;font-weight:700}
+#lock p{color:var(--mute);font-size:13px;margin-top:4px;min-height:18px}
+.dots{display:flex;gap:16px;margin:24px 0 30px}
+.dots i{width:16px;height:16px;border-radius:50%;border:2px solid var(--gold);transition:all .25s var(--ease)}
+.dots i.f{background:var(--gold);transform:scale(1.15)}
+.dots.shake{animation:shake .4s}
+@keyframes shake{20%,60%{transform:translateX(-12px)}40%,80%{transform:translateX(12px)}}
+.pad{display:grid;grid-template-columns:repeat(3,76px);gap:14px}
+.pad button{width:76px;height:76px;border-radius:50%;border:1px solid var(--line);background:var(--s1);color:var(--ink);font:inherit;font-size:28px;font-weight:600;transition:transform .15s,background .25s}
+.pad button:active{background:var(--s2);transform:scale(.9)}
+.pad .gh{background:none;border:0;font-size:13px;color:var(--gold);font-weight:700}
 @media(prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;transition-duration:.01ms!important}}
 </style>
 </head>
@@ -177,17 +203,19 @@ textarea:focus{border-color:var(--gold);box-shadow:0 0 0 4px rgba(232,201,130,.1
 
   <section class="sec" id="add">
     <div class="glass card">
-      <div class="seg t" id="segT" data-v="out"><button data-v="out" class="on">Chiqim</button><button data-v="in">Kirim</button></div>
-      <label>To'lov turi</label>
-      <div class="seg m" id="segM" data-v="naqd"><button data-v="naqd" class="on">💵 Naqd</button><button data-v="karta">💳 Karta</button></div>
+      <div class="seg t t3" id="segT" data-v="out"><button data-v="out" class="on">Chiqim</button><button data-v="in">Kirim</button><button data-v="tr">🔁 O'tkazma</button></div>
+      <div id="payBox"><label>To'lov turi</label>
+      <div class="seg m" id="segM" data-v="naqd"><button data-v="naqd" class="on">💵 Naqd</button><button data-v="karta">💳 Karta</button></div></div>
+      <div id="trBox" hidden><label>Yo'nalish</label>
+      <div class="seg d" id="segD" data-v="naqd"><button data-v="naqd" class="on">💵 Naqd → 💳 Karta</button><button data-v="karta">💳 Karta → 💵 Naqd</button></div></div>
       <label>Summa (so'm)</label>
       <input id="amt" type="text" inputmode="numeric" placeholder="0" autocomplete="off">
-      <label>Kategoriya</label>
+      <div id="catBox"><label>Kategoriya</label>
       <div class="cats" id="cats"></div>
       <div class="noteBox" id="noteBox"><div>
         <label>Izoh</label>
         <input id="note" placeholder="Nima uchun?" autocomplete="off">
-      </div></div>
+      </div></div></div>
       <label>Sana</label>
       <input id="date" type="date">
       <button class="btn" id="save">Saqlash</button>
@@ -204,6 +232,13 @@ textarea:focus{border-color:var(--gold);box-shadow:0 0 0 4px rgba(232,201,130,.1
       <div class="leg"><span>💵 Naqd <b id="pC">0%</b></span><span>💳 Karta <b id="pK">0%</b></span></div>
     </div>
     <div class="glass card"><h3>Kategoriya bo'yicha</h3><div id="bars"></div></div>
+    <div class="glass card"><h3>🔒 Xavfsizlik</h3>
+      <div class="sline"><span style="color:var(--mute)">PIN-kod</span><b id="sPin">O'chiq</b></div>
+      <div class="sline"><span style="color:var(--mute)">Face ID</span><b id="sFace">O'chiq</b></div>
+      <button class="btn ghost" id="bPin">PIN o'rnatish</button>
+      <button class="btn ghost" id="bFace" hidden>Face ID yoqish</button>
+      <button class="btn ghost" id="bOff" hidden>PIN-kodni o'chirish</button>
+    </div>
     <div class="glass card"><h3>Zaxira nusxa</h3>
       <p style="color:var(--mute);font-size:13px;margin:8px 0 4px">Ma'lumotlar shu brauzerda saqlanadi. Nusxa olib qo'ying.</p>
       <button class="btn ghost" id="copy">Nusxalash</button>
@@ -220,6 +255,16 @@ textarea:focus{border-color:var(--gold);box-shadow:0 0 0 4px rgba(232,201,130,.1
   <button data-s="hist"><span>🧾</span>Tarix</button>
   <button data-s="stat"><span>📊</span>Statistika</button>
 </nav>
+<div id="lock">
+  <div class="lg">💰</div><h2 id="lT">PIN-kodni kiriting</h2><p id="lS"></p>
+  <div class="dots" id="dots"><i></i><i></i><i></i><i></i></div>
+  <div class="pad" id="pad">
+    <button data-k="1">1</button><button data-k="2">2</button><button data-k="3">3</button>
+    <button data-k="4">4</button><button data-k="5">5</button><button data-k="6">6</button>
+    <button data-k="7">7</button><button data-k="8">8</button><button data-k="9">9</button>
+    <button class="gh" id="lAlt" data-k="alt"></button><button data-k="0">0</button><button class="gh" data-k="del" style="font-size:22px">⌫</button>
+  </div>
+</div>
 <div class="bd" id="bd"></div>
 <div class="sheet" id="sheet">
   <div class="grab"></div>
@@ -245,8 +290,8 @@ const save=()=>{try{localStorage.setItem("hisobim",JSON.stringify(store))}catch(
 const $=id=>document.getElementById(id);
 const fmt=n=>Math.round(n).toLocaleString("ru-RU").replace(/ /g," ");
 const today=()=>new Date().toISOString().slice(0,10);
-let type="out",pay="naqd",cat=null,month=today().slice(0,7),current="home";
-const icon=(t,c)=>(CATS[t].find(x=>x[1]===c)||["📦"])[0];
+let type="out",pay="naqd",dir="naqd",cat=null,month=today().slice(0,7),current="home";
+const icon=(t,c)=>t==="tr"?"🔁":(CATS[t].find(x=>x[1]===c)||["📦"])[0];
 const esc=s=>s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 
 function toast(m){const t=$("toast");t.textContent=m;t.classList.add("show");clearTimeout(toast.h);toast.h=setTimeout(()=>t.classList.remove("show"),1800)}
@@ -265,7 +310,8 @@ function months(){
   const names=["Yanvar","Fevral","Mart","Aprel","May","Iyun","Iyul","Avgust","Sentabr","Oktabr","Noyabr","Dekabr"];
   $("month").innerHTML=[...set].sort().reverse().map(m=>`<option value="${m}" ${m===month?"selected":""}>${names[+m.slice(5)-1]} ${m.slice(0,4)}</option>`).join("");
 }
-function row(x,i){return `<div class="item" style="--i:${i}"><div class="ic">${icon(x.t,x.c)}</div><div class="t"><b>${x.c}</b><small><span class="tag">${x.m==="karta"?"💳 Karta":"💵 Naqd"}</span>${x.d.slice(8)}.${x.d.slice(5,7)}${x.n?" · "+esc(x.n):""}</small></div><div class="a ${x.t}">${x.t==="in"?"+":"−"}${fmt(x.a)}</div><button class="del" data-id="${x.id}">✕</button></div>`}
+function row(x,i){const tr=x.t==="tr";const title=tr?(x.m==="karta"?"💳 Karta → 💵 Naqd":"💵 Naqd → 💳 Karta"):x.c;
+return `<div class="item" style="--i:${i}"><div class="ic">${icon(x.t,x.c)}</div><div class="t"><b>${title}</b><small>${tr?"":`<span class="tag">${x.m==="karta"?"💳 Karta":"💵 Naqd"}</span>`}${x.d.slice(8)}.${x.d.slice(5,7)}${x.n?" · "+esc(x.n):""}</small></div><div class="a ${x.t}">${tr?"⇄ ":x.t==="in"?"+":"−"}${fmt(x.a)}</div><button class="del" data-id="${x.id}">✕</button></div>`}
 const sum=(arr,t,m)=>arr.filter(x=>x.t===t&&(!m||x.m===m)).reduce((s,x)=>s+x.a,0);
 function render(){
   months();
@@ -273,7 +319,7 @@ function render(){
   const iC=sum(items,"in","naqd"),iK=sum(items,"in","karta"),eC=sum(items,"out","naqd"),eK=sum(items,"out","karta");
   count("inc",iC+iK);count("incCash",iC);count("incCard",iK);
   count("exp",eC+eK);count("expCash",eC);count("expCard",eK);
-  count("bal",iC+iK-eC-eK);count("balCash",iC-eC);count("balCard",iK-eK);
+  count("bal",iC+iK-eC-eK);const tc=sum(items,"tr","karta")-sum(items,"tr","naqd");count("balCash",iC-eC+tc);count("balCard",iK-eK-tc);
   const empty='<div class="empty"><b>🌙</b>Hali amallar yo\'q</div>';
   $("recent").innerHTML=items.slice(0,5).map(row).join("")||empty;
   $("list").innerHTML=items.map(row).join("")||empty;
@@ -291,11 +337,12 @@ function animateStats(eC,eK){
   $("pC").textContent=Math.round(pc)+"%";$("pK").textContent=Math.round(pk)+"%";
 }
 function renderCats(){
+  if(type==="tr")return;
   $("cats").innerHTML=CATS[type].map(([i,c],k)=>`<button style="animation-delay:${k*35}ms" data-c="${c}" class="${c===cat?"on":""}">${i} ${c}</button>`).join("");
   $("noteBox").classList.toggle("show",cat==="Boshqa");
 }
 function seg(el,val,attr){el.dataset.v=val;[...el.children].forEach(b=>b.classList.toggle("on",b.dataset.v===val))}
-$("segT").onclick=e=>{const b=e.target.closest("button");if(!b)return;type=b.dataset.v;cat=null;seg($("segT"),type);renderCats()};
+$("segT").onclick=e=>{const b=e.target.closest("button");if(!b)return;type=b.dataset.v;cat=null;seg($("segT"),type);setMode();renderCats()};
 $("segM").onclick=e=>{const b=e.target.closest("button");if(!b)return;pay=b.dataset.v;seg($("segM"),pay)};
 $("cats").onclick=e=>{const b=e.target.closest("button");if(!b)return;cat=b.dataset.c;
   document.querySelectorAll("#cats button").forEach(x=>{x.style.animation="none";x.classList.toggle("on",x.dataset.c===cat)});
@@ -305,9 +352,9 @@ $("amt").oninput=e=>{const v=e.target.value.replace(/\D/g,"");e.target.value=v?f
 $("save").onclick=()=>{
   const a=+$("amt").value.replace(/\D/g,"");
   if(!a)return toast("Summani kiriting");
-  if(!cat)return toast("Kategoriyani tanlang");
+  if(!cat&&type!=="tr")return toast("Kategoriyani tanlang");
   const d=$("date").value||today();
-  store.push({id:Date.now(),t:type,m:pay,a,c:cat,n:cat==="Boshqa"?$("note").value.trim():"",d});save();
+  store.push({id:Date.now(),t:type,m:type==="tr"?dir:pay,a,c:type==="tr"?"O'tkazma":cat,n:type!=="tr"&&cat==="Boshqa"?$("note").value.trim():"",d});save();
   $("amt").value="";$("note").value="";cat=null;renderCats();month=d.slice(0,7);render();toast("Saqlandi ✓");show("home");
 };
 function remove(e){const b=e.target.closest(".del");if(!b)return;
@@ -340,7 +387,7 @@ $("restore").onclick=()=>{
   let arr;
   try{arr=JSON.parse($("restoreTxt").value.trim())}catch(e){return toast("Matn noto'g'ri")}
   if(!Array.isArray(arr))return toast("Matn noto'g'ri");
-  const ok=arr.filter(x=>x&&typeof x.a==="number"&&(x.t==="in"||x.t==="out")&&typeof x.c==="string"&&/^\d{4}-\d{2}-\d{2}$/.test(x.d||""));
+  const ok=arr.filter(x=>x&&typeof x.a==="number"&&(x.t==="in"||x.t==="out"||x.t==="tr")&&typeof x.c==="string"&&/^\d{4}-\d{2}-\d{2}$/.test(x.d||""));
   const have=new Set(store.map(x=>x.id));let n=0;
   ok.forEach((x,i)=>{const id=x.id||Date.now()+i;if(have.has(id))return;have.add(id);
     store.push({id,t:x.t,m:x.m==="karta"?"karta":"naqd",a:x.a,c:x.c,n:typeof x.n==="string"?x.n:"",d:x.d});n++});
@@ -386,6 +433,84 @@ $("cUse").onclick=()=>{
   if(!(v>0))return toast("Natija musbat bo'lishi kerak");
   $("amt").value=fmt(v);openCalc(false);show("add");toast("Summa qo'yildi ✓");
 };
+function setMode(){const t=type==="tr";$("payBox").hidden=t;$("catBox").hidden=t;$("trBox").hidden=!t}
+$("segD").onclick=e=>{const b=e.target.closest("button");if(!b)return;dir=b.dataset.v;seg($("segD"),dir)};
+
+/* ---- lock: PIN + Face ID ---- */
+const LK="hisobim_lock";
+const getLock=()=>{try{return JSON.parse(localStorage.getItem(LK)||"null")}catch(e){return null}};
+const setLock=v=>{try{v?localStorage.setItem(LK,JSON.stringify(v)):localStorage.removeItem(LK)}catch(e){}};
+const b64=buf=>btoa(String.fromCharCode(...new Uint8Array(buf)));
+const unb64=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+async function hashPin(pin,salt){const d=await crypto.subtle.digest("SHA-256",new TextEncoder().encode(salt+":"+pin));return b64(d)}
+let lmode="unlock",lbuf="",lfirst="",busy=false;
+function lockUI(){
+  const L=getLock();
+  $("lT").textContent=lmode==="unlock"?"PIN-kodni kiriting":lmode==="set1"?"Yangi PIN o'rnating":"PIN-kodni takrorlang";
+  [...$("dots").children].forEach((d,k)=>d.classList.toggle("f",k<lbuf.length));
+  $("lAlt").textContent=lmode==="unlock"?(L&&L.cred?"Face ID":""):"Bekor";
+}
+function shake(){const d=$("dots");d.classList.remove("shake");void d.offsetWidth;d.classList.add("shake");try{navigator.vibrate&&navigator.vibrate(120)}catch(e){}}
+function openLock(m){lmode=m;lbuf="";lfirst="";$("lS").textContent=m==="unlock"?"":"4 ta raqam";$("lock").classList.add("show");lockUI()}
+function closeLock(){$("lS").textContent="";document.documentElement.classList.remove("locked");$("lock").classList.remove("show");lbuf="";secUI()}
+async function lockKey(k){
+  if(busy)return;
+  if(k==="alt"){if(lmode==="unlock")faceUnlock(true);else closeLock();return}
+  if(k==="del"){lbuf=lbuf.slice(0,-1);lockUI();return}
+  if(lbuf.length>=4)return;
+  lbuf+=k;lockUI();
+  if(lbuf.length<4)return;
+  busy=true;
+  try{
+    const L=getLock();
+    if(lmode==="unlock"){
+      if(L&&await hashPin(lbuf,L.salt)===L.hash){closeLock()}
+      else{shake();$("lS").textContent="PIN noto'g'ri"}
+    }else if(lmode==="set1"){lfirst=lbuf;lmode="set2";$("lS").textContent=""}
+    else{
+      if(lbuf===lfirst){
+        const salt=b64(crypto.getRandomValues(new Uint8Array(12)));
+        setLock({salt,hash:await hashPin(lbuf,salt),cred:L&&L.cred||null});
+        closeLock();toast("PIN saqlandi ✓");
+      }else{shake();lmode="set1";lfirst="";$("lS").textContent="Mos kelmadi, qaytadan"}
+    }
+  }catch(e){shake();$("lS").textContent="Xatolik"}
+  lbuf="";busy=false;if($("lock").classList.contains("show")||document.documentElement.classList.contains("locked"))lockUI();
+}
+$("pad").onclick=e=>{const b=e.target.closest("button");if(b)lockKey(b.dataset.k)};
+async function faceUnlock(manual){
+  const L=getLock();if(!L||!L.cred||!window.PublicKeyCredential)return;
+  try{
+    await navigator.credentials.get({publicKey:{challenge:crypto.getRandomValues(new Uint8Array(32)),rpId:location.hostname,allowCredentials:[{type:"public-key",id:unb64(L.cred)}],userVerification:"required",timeout:60000}});
+    closeLock();
+  }catch(e){if(manual)toast("Face ID ishlamadi, PIN kiriting")}
+}
+async function enableFace(){
+  const L=getLock();if(!L)return;
+  if(!window.PublicKeyCredential)return toast("Bu brauzer Face ID'ni qo'llamaydi");
+  try{
+    const c=await navigator.credentials.create({publicKey:{challenge:crypto.getRandomValues(new Uint8Array(32)),rp:{name:"Hisobim",id:location.hostname},user:{id:crypto.getRandomValues(new Uint8Array(16)),name:"hisobim",displayName:"Hisobim"},pubKeyCredParams:[{type:"public-key",alg:-7},{type:"public-key",alg:-257}],authenticatorSelection:{authenticatorAttachment:"platform",userVerification:"required"},timeout:60000}});
+    L.cred=b64(c.rawId);setLock(L);secUI();toast("Face ID yoqildi ✓");
+  }catch(e){toast("Face ID yoqilmadi")}
+}
+function secUI(){
+  const L=getLock();
+  $("sPin").textContent=L?"Yoqilgan":"O'chiq";$("sFace").textContent=L&&L.cred?"Yoqilgan":"O'chiq";
+  $("bPin").textContent=L?"PIN-kodni o'zgartirish":"PIN o'rnatish";
+  $("bFace").hidden=!L;$("bFace").textContent=L&&L.cred?"Face ID'ni o'chirish":"Face ID yoqish";
+  $("bOff").hidden=!L;
+}
+$("bPin").onclick=()=>openLock("set1");
+$("bFace").onclick=()=>{const L=getLock();if(L&&L.cred){L.cred=null;setLock(L);secUI();toast("Face ID o'chirildi")}else enableFace()};
+$("bOff").onclick=()=>{setLock(null);secUI();toast("PIN o'chirildi")};
+let hidAt=0;
+document.addEventListener("visibilitychange",()=>{
+  if(document.hidden){hidAt=Date.now();return}
+  if(getLock()&&hidAt&&Date.now()-hidAt>15000&&!$("lock").classList.contains("show")){lmode="unlock";lbuf="";document.documentElement.classList.add("locked");lockUI();setTimeout(()=>faceUnlock(false),300)}
+});
+secUI();
+if(getLock()){lockUI();setTimeout(()=>faceUnlock(false),400)}
+
 $("date").value=today();
 renderCats();render();
 </script>
